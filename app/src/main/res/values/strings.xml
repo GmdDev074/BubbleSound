@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">BubbleSound</string>
+    <string name="recognized_text_placeholder">Recognized text will appear here...</string>
+</resources>
